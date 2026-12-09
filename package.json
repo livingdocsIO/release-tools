@@ -9,7 +9,7 @@
   },
   "scripts": {
     "test": "./tests/index.sh && tape tests/js/*.js | tap-spec",
-    "semantic-release": "./bin/semantic-release.sh"
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -31,15 +31,12 @@
     "yargs": "^11.0.0"
   },
   "devDependencies": {
-    "@semantic-release/condition-travis": "^6.0.0",
     "eslint": "^4.18.0",
     "eslint-config-standard": "^11.0.0",
     "eslint-plugin-import": "^2.11.0",
     "eslint-plugin-node": "^6.0.1",
     "eslint-plugin-promise": "^3.7.0",
     "eslint-plugin-standard": "^3.0.1",
-    "semantic-release": "^7.0.2",
-    "semantic-release-verify-patch": "^1.1.0",
     "tap-spec": "^4.1.1",
     "tape": "^4.8.0"
   },
@@ -48,8 +45,5 @@
     "lib": "lib",
     "test": "tests"
   },
-  "license": "ISC",
-  "release": {
-    "extends": "@livingdocs/semantic-release-presets/npm-github-verify"
-  }
+  "license": "ISC"
 }
