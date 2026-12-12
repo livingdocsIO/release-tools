@@ -10,17 +10,17 @@ function stubProperty (obj, prop, val) {
 }
 
 const mockedGitTags = ['1.0.0', '1.0.1', '1.0.2', '2.0.0', '2.0.1', '2.1.0', '4.0.0', '4.2.0']
-const stubListGitTags = stubProperty(validateRelease, 'listGitTags', function (callback) {return callback(null, mockedGitTags)})
+const stubListGitTags = stubProperty(validateRelease, 'listGitTags', function (callback) { return callback(null, mockedGitTags) })
 
 test('mocked listGitTags()', function (t) {
   t.plan(1)
-  validateRelease.listGitTags(function(err, versions) {
+  validateRelease.listGitTags(function (err, versions) {
     if (err) {
       return t.end(err)
     }
     t.deepEqual(versions, mockedGitTags)
   })
-});
+})
 
 test('version is the latest version and has a minor or major successor version', function (t) {
   t.plan(4)

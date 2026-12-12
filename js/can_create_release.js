@@ -1,5 +1,5 @@
 const validateRelease = require('./validate_release')
-const versions = validateRelease.listGitTags(function(err, versions) {
+validateRelease.listGitTags(function (err, versions) {
   if (err) {
     console.error(err)
     process.exit(1)

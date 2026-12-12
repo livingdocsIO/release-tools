@@ -7,4 +7,4 @@ commands.forEach(cmd => yargs.command(cmd.command, cmd.desc, cmd.builder, cmd.ha
 yargs
   .help()
   .demand(1)
-  .argv
+  .parse(process.argv.slice(2))
